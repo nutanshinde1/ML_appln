@@ -638,8 +638,6 @@ Pimpri Chinchwad College of Engineering (PCCOE)
 
 This project is intended for academic and research purposes.
 
-The current results represent baseline experiments on the SWELL-KW dataset. The model performance should not be interpreted as a clinically validated or production-ready stress detection system.
-
 ---
 
 # ⭐ Project Status
